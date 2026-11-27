@@ -1,4 +1,18 @@
-# Stage 3: reading order, sentences, embeddings, tables of contents, editorial units
+# Stage 3. Reading order, sentence segmentation, embeddings and editorial structure
+
+This stage builds the units of analysis above the level of the text block. It comprises four operations.
+
+First, the reading order of each page is reconstructed. Printed rules that separate independent notices are detected, with figures and tables masked, and the regions are ordered by a column-first recursive XY-cut; captions are kept apart from the running text.
+
+Second, the ordered text is segmented into sentences with SaT, a multilingual model that does not depend on punctuation, which is unreliable in OCR output.
+
+Third, text is embedded with BGE-M3 at four levels of granularity (sentence, block, page and editorial unit), for a total of 2.48 million vectors, on the CC-IN2P3 computing centre.
+
+Fourth, the editorial structure of each issue is recovered in two passes by an open-weight vision-language model that receives the page image together with the OCR lines. The first pass reads the printed table of contents where one exists; the second segments the body of the issue into editorial units and assigns each to one of twelve genres. Every extracted item must cite the identifiers of the OCR lines on which it rests, and items that fail this check are rejected.
+
+Scripts whose names begin with `tester_`, `voir_` or `sonder_` are the tests and viewers used to design and inspect these operations; they are published as a record of the method.
+
+## Files
 
 | File | Purpose |
 |---|---|
@@ -46,8 +60,9 @@
 | `voir_subdivisions.py` | Generate the standalone display for the shared-folio test. |
 | `voir_subdivisions_elargies.py` | Generate the standalone display for the shared-folio test. |
 
-## French file names: glossary
+
+## Glossary of French file names
 
 `traiter` process, `numero` issue, `sommaire` table of contents, `unites` editorial units, `plongements` embeddings, `phrases` sentences, `blocs` blocks, `revues` periodicals, `enchainement` job chain, `preparer` prepare, `verifier` check, `voir` / `visionneuse` viewer, `relier` link, `reconstituer` rebuild, `dedupliquer` deduplicate, `carte` map, `generer` generate, `renommer` rename, `unifier` merge, `bilan` summary, `donnees` data.
 
-On-screen messages and the prompts sent to the language models are kept exactly as they were run; some are in French.
+Console messages and the prompts submitted to the language models are published as they were executed; part of them is in French.

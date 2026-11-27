@@ -1,4 +1,10 @@
-# Embedding maps, opposition tests and public HTML pages
+# Exploratory analyses and public interfaces
+
+This directory gathers the scripts written for the DH2027 proposal on the *Whole Earth* publications. They draw only on data produced by the preceding stages and call no external service.
+
+Three scripts compute a two-dimensional map of the 54,685 editorial units of the three *Whole Earth* titles from their BGE-M3 embeddings (principal component analysis followed by UMAP). One script tests navigation by opposition among book reviews under three definitions of distance; its result is that distance in the embedding space separates subjects and registers and does not retrieve opposing arguments. The remaining scripts generate the public versions of the bibliography and of the tables of contents, in which every reference to a page points to an online facsimile, and the BibTeX files prepared for the Zotero group library.
+
+## Files
 
 | File | Purpose |
 |---|---|
@@ -9,8 +15,9 @@
 | `generer_sommaires_publics.py` | Public edition of the tables-of-contents browser: links to local PDFs are replaced by links to the page of the online facsimile. Works on a copy of the existing HTML (read-only). Usage: python3 generer_sommaires_publics.py <project_root> <output.html> |
 | `test_opposition.py` | Tests of navigation "by opposition", restricted to the book reviews of the Whole Earth family. Three definitions compared: (a) lowest raw cosine; (b) most negative cosine after centring on the mean of the reviews; (c) the same after removing the first 5 principal components (which mostly carry register and format). No API call. |
 
-## French file names: glossary
+
+## Glossary of French file names
 
 `traiter` process, `numero` issue, `sommaire` table of contents, `unites` editorial units, `plongements` embeddings, `phrases` sentences, `blocs` blocks, `revues` periodicals, `enchainement` job chain, `preparer` prepare, `verifier` check, `voir` / `visionneuse` viewer, `relier` link, `reconstituer` rebuild, `dedupliquer` deduplicate, `carte` map, `generer` generate, `renommer` rename, `unifier` merge, `bilan` summary, `donnees` data.
 
-On-screen messages and the prompts sent to the language models are kept exactly as they were run; some are in French.
+Console messages and the prompts submitted to the language models are published as they were executed; part of them is in French.
