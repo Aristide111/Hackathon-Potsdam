@@ -1,0 +1,17 @@
+{
+  "revue": "wechselwirkung",
+  "model": "gemma-4-31b-it",
+  "total_units": 959,
+  "books_units": 614,
+  "unique_books": 496,
+  "alignment": {
+    "aligned_ambiguous": 121,
+    "ocr_only": 181,
+    "aligned_high": 194
+  },
+  "digitization": {
+    "none": 473,
+    "ia_borrow": 22,
+    "open_download": 1
+  }
+}

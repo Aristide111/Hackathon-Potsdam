@@ -1,0 +1,17 @@
+{
+  "revue": "la_gueule_ouverte",
+  "model": "gemma-4-31b-it",
+  "total_units": 3294,
+  "books_units": 416,
+  "unique_books": 368,
+  "alignment": {
+    "aligned_ambiguous": 81,
+    "aligned_high": 117,
+    "ocr_only": 170
+  },
+  "digitization": {
+    "none": 344,
+    "ia_borrow": 21,
+    "open_download": 3
+  }
+}

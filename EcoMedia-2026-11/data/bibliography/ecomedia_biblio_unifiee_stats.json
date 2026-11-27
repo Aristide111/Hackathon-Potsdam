@@ -1,0 +1,17 @@
+{
+  "raw_per_periodical_books": 12310,
+  "unified_unique_books": 10705,
+  "duplicates_merged": 1605,
+  "multi_periodical_books": 1031,
+  "local_pdfs_linked": 178,
+  "alignment": {
+    "ocr_only": 2858,
+    "aligned_high": 6606,
+    "aligned_ambiguous": 1241
+  },
+  "digitization": {
+    "none": 5940,
+    "ia_borrow": 4553,
+    "open_download": 212
+  }
+}

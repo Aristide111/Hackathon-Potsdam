@@ -1,0 +1,15 @@
+measure,Whole Earth Catalog,CoEvolution Quarterly,Whole Earth Review,In Total,source
+PDFs,24,41,66,131,pivots/documents.jsonl
+Pages,4508,6296,9002,19806,dossier technique du 26 novembre (pages PDF)
+Images,27818,9788,17670,55276,metadata.csv (illustrations detectees)
+Images with detected caption,7512,2735,3441,13688,metadata.csv
+Words (OCR),5985402,4350434,6132753,16468589,index-bge-m3/blocs_meta.sqlite
+Sentences,370488,250237,362623,983348,index-bge-m3/phrases_meta.sqlite
+Questions (sentences ending with ?; 4 words or more),5614,7196,9406,22216,index-bge-m3/phrases_meta.sqlite
+Editorial units (all genres),23215,12023,19447,54685,index-bge-m3/units_all_meta.sqlite
+of which articles,4565,4104,6618,15287,idem
+of which reviews,8913,2431,4778,16122,idem
+of which notices,2542,1193,1894,5629,idem
+of which letters,974,841,896,2711,idem
+of which advertisements,4135,1335,2714,8184,idem
+Distinct reviewed books (per title),5826,2032,3588,9853 after merging across the three titles,bibliographie recensee/*_stats.json et ecomedia_biblio_unifiee.jsonl

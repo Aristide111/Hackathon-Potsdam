@@ -1,0 +1,17 @@
+{
+  "revue": "whole_earth_catalog",
+  "model": "gemma-4-31b-it",
+  "total_units": 11446,
+  "books_units": 8295,
+  "unique_books": 5826,
+  "alignment": {
+    "ocr_only": 2044,
+    "aligned_high": 3150,
+    "aligned_ambiguous": 632
+  },
+  "digitization": {
+    "none": 3552,
+    "ia_borrow": 2162,
+    "open_download": 112
+  }
+}

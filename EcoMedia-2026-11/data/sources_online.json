@@ -1,0 +1,407 @@
+{
+  "archive_org": {
+    "1968_WholeEarthCatalog.pdf": "wholeearthcatalo00unse_8",
+    "1969_WholeEarthCatalog_1.pdf": "wholeearthcatalo00unse_10",
+    "1969_WholeEarthCatalog_2.pdf": "difficultbutposs00unse",
+    "1969_WholeEarthCatalog_3.pdf": "difficultbutposs00unse_0",
+    "1969_WholeEarthCatalog_4.pdf": "wholeearthcatalo00unse_7",
+    "1970_WholeEarthCatalog_1.pdf": "wholeearthcatalo00unse_6",
+    "1970_WholeEarthCatalog_2.pdf": "wholeearthcatalo00unse_5",
+    "1970_WholeEarthCatalog_3.pdf": "wholeearthcatalo00unse_1",
+    "1970_WholeEarthCatalog_4.pdf": "wholeearthcatalo00unse_9",
+    "1970_WholeEarthCatalog_5.pdf": "wholeearthcatalo00unse_4",
+    "1970_WholeEarthCatalog_6.pdf": "wholeearthcatalo00unse_0",
+    "1971_WholeEarthCatalog_1.pdf": "lastwholeearthca00unse",
+    "1971_WholeEarthCatalog_2.pdf": "wholeearthcatalo00unse_3",
+    "1971_WholeEarthCatalog_3.pdf": "lastsupplementto00unse",
+    "1974_WholeEarthCatalog_1.pdf": "wholeearthepilog00unse_0",
+    "1974_WholeEarthCatalog_2.pdf": "wholeearthepilog00unse",
+    "1975_WholeEarthCatalog.pdf": "updatedlastwhole00unse",
+    "1980_WholeEarthCatalog.pdf": "nextwholeearthca00unse",
+    "1986_WholeEarthCatalog.pdf": "essentialwholeea00unse",
+    "1988_WholeEarthCatalog.pdf": "wholeearthcatalo00unse_2",
+    "1989_WholeEarthCatalog.pdf": "fringesofreasonw00unse",
+    "1990_WholeEarthCatalog.pdf": "wholeearthecolog00unse",
+    "1994_WholeEarthCatalog.pdf": "millenniumwholee00unse",
+    "1998_WholeEarthCatalog.pdf": "wholeearthcatalo00unse",
+    "1974_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_41",
+    "1974_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse",
+    "1974_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_0",
+    "1974_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_1",
+    "1975_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_2",
+    "1975_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_3",
+    "1975_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_4",
+    "1975_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_5",
+    "1976_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_6",
+    "1976_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_7",
+    "1976_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_8",
+    "1976_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_9",
+    "1977_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_10",
+    "1977_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_11",
+    "1977_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_12",
+    "1977_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_17",
+    "1978_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_14",
+    "1978_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_15",
+    "1978_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_16",
+    "1978_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_17",
+    "1979_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_18",
+    "1979_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_19",
+    "1979_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_20",
+    "1979_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_21",
+    "1980_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_22",
+    "1980_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_23",
+    "1980_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_24",
+    "1981_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_25",
+    "1981_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_26",
+    "1981_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_27",
+    "1981_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_28",
+    "1982_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_29",
+    "1982_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_30",
+    "1982_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_31",
+    "1982_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_32",
+    "1983_CoevolutionQuarterly_1.pdf": "coevolutionquart00unse_33",
+    "1983_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_34",
+    "1983_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_35",
+    "1983_CoevolutionQuarterly_4.pdf": "coevolutionquart00unse_36",
+    "1984_CoevolutionQuarterly_2.pdf": "coevolutionquart00unse_38",
+    "1984_CoevolutionQuarterly_3.pdf": "coevolutionquart00unse_39",
+    "1985_WholeEarthReview_1.pdf": "wholeearthreview00unse",
+    "1985_WholeEarthReview_2.pdf": "wholeearthreview00unse_0",
+    "1985_WholeEarthReview_3.pdf": "wholeearthreview00unse_1",
+    "1985_WholeEarthReview_4.pdf": "wholeearthreview00unse_2",
+    "1985_WholeEarthReview_5.pdf": "wholeearthreview00unse_3",
+    "1985_WholeEarthReview_6.pdf": "wholeearthreview00unse_4",
+    "1986_WholeEarthReview_1.pdf": "wholeearthreview00unse_5",
+    "1986_WholeEarthReview_2.pdf": "wholeearthreview00unse_6",
+    "1986_WholeEarthReview_3.pdf": "wholeearthreview00unse_7",
+    "1986_WholeEarthReview_4.pdf": "wholeearthreview00unse_8",
+    "1987_WholeEarthReview_1.pdf": "wholeearthreview00unse_9",
+    "1987_WholeEarthReview_2.pdf": "wholeearthreview00unse_10",
+    "1987_WholeEarthReview_3.pdf": "wholeearthreview00unse_11",
+    "1987_WholeEarthReview_4.pdf": "wholeearthreview00unse_12",
+    "1988_WholeEarthReview_1.pdf": "wholeearthreview00unse_13",
+    "1988_WholeEarthReview_2.pdf": "wholeearthreview00unse_14",
+    "1988_WholeEarthReview_3.pdf": "wholeearthreview00unse_15",
+    "1988_WholeEarthReview_4.pdf": "wholeearthreview00unse_16",
+    "1989_WholeEarthReview_1.pdf": "wholeearthreview00unse_17",
+    "1989_WholeEarthReview_2.pdf": "wholeearthreview00unse_18",
+    "1989_WholeEarthReview_3.pdf": "wholeearthreview00unse_19",
+    "1989_WholeEarthReview_4.pdf": "wholeearthreview00unse_20",
+    "1990_WholeEarthReview_1.pdf": "wholeearthreview00unse_21",
+    "1990_WholeEarthReview_2.pdf": "wholeearthreview00unse_22",
+    "1990_WholeEarthReview_3.pdf": "wholeearthreview00unse_23",
+    "1990_WholeEarthReview_4.pdf": "wholeearthreview00unse_24",
+    "1991_WholeEarthReview_1.pdf": "wholeearthreview00unse_25",
+    "1991_WholeEarthReview_2.pdf": "wholeearthreview00unse_26",
+    "1991_WholeEarthReview_3.pdf": "wholeearthreview00unse_27",
+    "1991_WholeEarthReview_4.pdf": "wholeearthreview00unse_28",
+    "1992_WholeEarthReview_1.pdf": "wholeearthreview00unse_29",
+    "1992_WholeEarthReview_2.pdf": "wholeearthreview00unse_30",
+    "1992_WholeEarthReview_3.pdf": "wholeearthreview00unse_31",
+    "1992_WholeEarthReview_4.pdf": "wholeearthreview00unse_32",
+    "1993_WholeEarthReview_1.pdf": "wholeearthreview00unse_33",
+    "1993_WholeEarthReview_2.pdf": "wholeearthreview00unse_34",
+    "1993_WholeEarthReview_3.pdf": "wholeearthreview00unse_35",
+    "1993_WholeEarthReview_4.pdf": "wholeearthreview00unse_36",
+    "1994_WholeEarthReview_1.pdf": "wholeearthreview00unse_37",
+    "1994_WholeEarthReview_2.pdf": "wholeearthreview00unse_38",
+    "1994_WholeEarthReview_4.pdf": "wholeearthreview00unse_39",
+    "1995_WholeEarthReview_1.pdf": "wholeearthreview00unse_40",
+    "1995_WholeEarthReview_2.pdf": "wholeearthreview00unse_41",
+    "1995_WholeEarthReview_3.pdf": "wholeearthreview00unse_42",
+    "1995_WholeEarthReview_4.pdf": "wholeearthreview00unse_43",
+    "1996_WholeEarthReview_1.pdf": "wholeearthreview00unse_44",
+    "1997_WholeEarthReview_2.pdf": "wholeearthsummer00unse",
+    "1997_WholeEarthReview_4.pdf": "wholeearthwinter00unse",
+    "1998_WholeEarthReview_1.pdf": "wholeearthspring00unse",
+    "1998_WholeEarthReview_2.pdf": "wholeearthsummer00unse_0",
+    "1998_WholeEarthReview_3.pdf": "wholeearthfall1900unse",
+    "1999_WholeEarthReview_1.pdf": "wholeearthspring00unse_0",
+    "1999_WholeEarthReview_2.pdf": "wholeearthsummer00unse_1",
+    "1999_WholeEarthReview_3.pdf": "wholeearthfall1900unse_0",
+    "1999_WholeEarthReview_4.pdf": "wholeearthwinter00unse_0",
+    "2000_WholeEarthReview_1.pdf": "wholeearthspring00unse_1",
+    "2000_WholeEarthReview_2.pdf": "wholeearthsummer00unse_2",
+    "2000_WholeEarthReview_3.pdf": "wholeearthfall2000unse",
+    "2000_WholeEarthReview_4.pdf": "wholeearthwinter00unse_1",
+    "2001_WholeEarthReview_1.pdf": "wholeearthspring00unse_2",
+    "2001_WholeEarthReview_2.pdf": "wholeearthsummer00unse_3",
+    "2001_WholeEarthReview_4.pdf": "wholeearthwinter00unse_2",
+    "2002_WholeEarthReview_1.pdf": "wholeearthspring00unse_3",
+    "2002_WholeEarthReview_2.pdf": "wholeearthsummer00unse_4",
+    "2002_WholeEarthReview_3.pdf": "wholeearthfall2000unse_0",
+    "2002_WholeEarthReview_4.pdf": "wholeearthwinter00unse_3"
+  },
+  "wechselwirkung_eperiodica": {
+    "1979_1.pdf": {
+      "year": "1979",
+      "band": 1,
+      "start_page": 4,
+      "heft": 0
+    },
+    "1979_2.pdf": {
+      "year": "1979",
+      "band": 1,
+      "start_page": 64,
+      "heft": 1
+    },
+    "1979_3.pdf": {
+      "year": "1979",
+      "band": 1,
+      "start_page": 132,
+      "heft": 2
+    },
+    "1979_4.pdf": {
+      "year": "1979",
+      "band": 1,
+      "start_page": 200,
+      "heft": 3
+    },
+    "1980_1.pdf": {
+      "year": "1980",
+      "band": 2,
+      "start_page": 4,
+      "heft": 4
+    },
+    "1980_2.pdf": {
+      "year": "1980",
+      "band": 2,
+      "start_page": 70,
+      "heft": 5
+    },
+    "1980_3.pdf": {
+      "year": "1980",
+      "band": 2,
+      "start_page": 142,
+      "heft": 6
+    },
+    "1980_4.pdf": {
+      "year": "1980",
+      "band": 2,
+      "start_page": 209,
+      "heft": 7
+    },
+    "1981_1.pdf": {
+      "year": "1981",
+      "band": 3,
+      "start_page": 4,
+      "heft": 8
+    },
+    "1981_2.pdf": {
+      "year": "1981",
+      "band": 3,
+      "start_page": 69,
+      "heft": 9
+    },
+    "1981_3.pdf": {
+      "year": "1981",
+      "band": 3,
+      "start_page": 134,
+      "heft": 10
+    },
+    "1981_4.pdf": {
+      "year": "1981",
+      "band": 3,
+      "start_page": 201,
+      "heft": 11
+    },
+    "1982_1.pdf": {
+      "year": "1982",
+      "band": 4,
+      "start_page": 4,
+      "heft": 12
+    },
+    "1982_2.pdf": {
+      "year": "1982",
+      "band": 4,
+      "start_page": 69,
+      "heft": 13
+    },
+    "1982_3.pdf": {
+      "year": "1982",
+      "band": 4,
+      "start_page": 133,
+      "heft": 14
+    },
+    "1982_4.pdf": {
+      "year": "1982",
+      "band": 4,
+      "start_page": 201,
+      "heft": 15
+    },
+    "1983_1.pdf": {
+      "year": "1983",
+      "band": 5,
+      "start_page": 4,
+      "heft": 16
+    },
+    "1983_2.pdf": {
+      "year": "1983",
+      "band": 5,
+      "start_page": 70,
+      "heft": 17
+    },
+    "1983_3.pdf": {
+      "year": "1983",
+      "band": 5,
+      "start_page": 137,
+      "heft": 18
+    },
+    "1983_4.pdf": {
+      "year": "1983",
+      "band": 5,
+      "start_page": 201,
+      "heft": 19
+    },
+    "1984_1.pdf": {
+      "year": "1984",
+      "band": 6,
+      "start_page": 4,
+      "heft": 20
+    },
+    "1984_2.pdf": {
+      "year": "1984",
+      "band": 6,
+      "start_page": 67,
+      "heft": 21
+    },
+    "1984_3.pdf": {
+      "year": "1984",
+      "band": 6,
+      "start_page": 132,
+      "heft": 22
+    },
+    "1984_4.pdf": {
+      "year": "1984",
+      "band": 6,
+      "start_page": 198,
+      "heft": 23
+    },
+    "1985_1.pdf": {
+      "year": "1985",
+      "band": 7,
+      "start_page": 4,
+      "heft": 24
+    },
+    "1985_2.pdf": {
+      "year": "1985",
+      "band": 7,
+      "start_page": 67,
+      "heft": 25
+    },
+    "1985_3.pdf": {
+      "year": "1985",
+      "band": 7,
+      "start_page": 132,
+      "heft": 26
+    },
+    "1985_4.pdf": {
+      "year": "1985",
+      "band": 7,
+      "start_page": 196,
+      "heft": 27
+    },
+    "1986_1.pdf": {
+      "year": "1986",
+      "band": 8,
+      "start_page": 4,
+      "heft": 28
+    },
+    "1986_2.pdf": {
+      "year": "1986",
+      "band": 8,
+      "start_page": 70,
+      "heft": 29
+    },
+    "1986_3.pdf": {
+      "year": "1986",
+      "band": 8,
+      "start_page": 131,
+      "heft": 30
+    },
+    "1986_4.pdf": {
+      "year": "1986",
+      "band": 8,
+      "start_page": 193,
+      "heft": 31
+    },
+    "1987_1.pdf": {
+      "year": "1987",
+      "band": 9,
+      "start_page": 4,
+      "heft": 32
+    },
+    "1987_2.pdf": {
+      "year": "1987",
+      "band": 9,
+      "start_page": 67,
+      "heft": 33
+    },
+    "1987_3.pdf": {
+      "year": "1987",
+      "band": 9,
+      "start_page": 133,
+      "heft": 34
+    },
+    "1987_4.pdf": {
+      "year": "1987",
+      "band": 9,
+      "start_page": 194,
+      "heft": 35
+    },
+    "1988_1.pdf": {
+      "year": "1988",
+      "band": 10,
+      "start_page": 4,
+      "heft": 36
+    },
+    "1988_2.pdf": {
+      "year": "1988",
+      "band": 10,
+      "start_page": 70,
+      "heft": 37
+    },
+    "1988_3.pdf": {
+      "year": "1988",
+      "band": 10,
+      "start_page": 136,
+      "heft": 38
+    },
+    "1988_4.pdf": {
+      "year": "1988",
+      "band": 10,
+      "start_page": 200,
+      "heft": 39
+    },
+    "1989_1.pdf": {
+      "year": "1989",
+      "band": 11,
+      "start_page": 4,
+      "heft": 40
+    },
+    "1989_2.pdf": {
+      "year": "1989",
+      "band": 11,
+      "start_page": 72,
+      "heft": 41
+    },
+    "1989_3.pdf": {
+      "year": "1989",
+      "band": 11,
+      "start_page": 139,
+      "heft": 42
+    },
+    "1989_4.pdf": {
+      "year": "1989",
+      "band": 11,
+      "start_page": 206,
+      "heft": 43
+    },
+    "1990_1.pdf": {
+      "year": "1990",
+      "band": 12,
+      "start_page": 4,
+      "heft": 44
+    }
+  }
+}

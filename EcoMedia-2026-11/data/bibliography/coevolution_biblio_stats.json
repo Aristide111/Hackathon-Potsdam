@@ -1,0 +1,15 @@
+{
+  "total_units": 3698,
+  "books_units": 2202,
+  "unique_books": 2032,
+  "alignment": {
+    "aligned_high": 1507,
+    "aligned_ambiguous": 237,
+    "ocr_only": 288
+  },
+  "digitization": {
+    "ia_borrow": 1058,
+    "none": 909,
+    "open_download": 65
+  }
+}
