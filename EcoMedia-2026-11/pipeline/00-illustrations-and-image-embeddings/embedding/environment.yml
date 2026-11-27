@@ -1,0 +1,15 @@
+name: siglip-search
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.11
+  - pytorch>=2.1
+  - torchvision
+  - pip
+  - pip:
+      - transformers>=4.40
+      - gradio>=4.0
+      - numpy
+      - Pillow

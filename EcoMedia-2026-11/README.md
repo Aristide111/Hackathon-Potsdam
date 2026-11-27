@@ -10,13 +10,13 @@ Silvan Auf der Maur, Aristide Curtelin, Sybille Neumeyer, Birgit Schneider and J
 
 ## Method
 
-The processing chain separates five operations that end-to-end models usually merge, and records the provenance of each result.
+The project proceeded in two phases. The first, begun in Potsdam, extracted the 70,654 illustrations of the corpus and encoded them with SigLIP 2 in an embedding space shared by images and texts, which allows the collection to be searched by a phrase, by an image, or by both; this component is documented in `pipeline/00-illustrations-and-image-embeddings/` and underlies the public image explorer. The second phase extended the analysis to the whole page. Its processing chain separates five operations that end-to-end models usually merge, and records the provenance of each result.
 
 1. **Layout analysis.** Each page is segmented into typed regions (titles, text blocks, figures, captions, tables) with DocLayout-YOLO. The full corpus yields 806,117 regions, stored with their coordinates in the source PDF.
 2. **Optical character recognition.** Regions are transcribed individually with Apple Vision, which returns line-level coordinates (733,657 text blocks, 4.4 million lines). The choice of engine rests on a paired benchmark reported in `pipeline/05-benchmarks/`.
 3. **Reading order and segmentation.** The reading order of multi-column pages is reconstructed by rule detection and recursive XY-cut; sentences are segmented with SaT.
 4. **Editorial structure.** Printed tables of contents and the body of each issue are segmented into about 82,000 editorial units, assigned to twelve genres, by open-weight vision-language models whose outputs are validated against OCR line identifiers.
-5. **Retrieval and alignment.** Text is embedded at four levels (sentence, block, page, editorial unit) with BGE-M3, for a total of 2.48 million vectors, and illustrations are embedded with SigLIP 2. Books reviewed in the periodicals are extracted and aligned with library catalogues (Open Library, Internet Archive, HathiTrust, Library of Congress, BnF, DNB).
+5. **Retrieval and alignment.** Text is embedded at four levels (sentence, block, page, editorial unit) with BGE-M3, for a total of 2.48 million vectors, and each illustration of the first phase is linked to its page. Books reviewed in the periodicals are extracted and aligned with library catalogues (Open Library, Internet Archive, HathiTrust, Library of Congress, BnF, DNB).
 
 Computation relied on public research infrastructures: the CC-IN2P3 computing centre for layout analysis and embeddings, and the ILaaS and Albert services for language-model inference. A technical account of each stage, with measured compute and an estimate of the associated emissions, is given in `pipeline/05-benchmarks/PAPER-DOSSIER-EN.md`.
 
@@ -29,8 +29,8 @@ Computation relied on public research infrastructures: the CC-IN2P3 computing ce
 | `data/DATABASE-SCHEMA.md` | Specification of the relational and vector database. |
 | `data/sources_online.json` | Concordance between file names and the identifiers of the public facsimiles. |
 | `data/corpus_figures_whole_earth.csv` | Descriptive statistics for the three *Whole Earth* titles. |
-| `docs/ecomedia-bibliography.html` | Self-contained interface for consulting the bibliography of reviewed books. |
-| `docs/ecomedia-contents.html` | Self-contained interface for consulting the tables of contents of the 490 issues. |
+| `docs/ecomedia-bibliography.html` | Self-contained interface for consulting the bibliography of reviewed books, published at https://prelia.fr/ecomedia/bibliography/. |
+| `docs/ecomedia-contents.html` | Self-contained interface for consulting the tables of contents of the 490 issues, published at https://prelia.fr/ecomedia/contents/. |
 
 The bibliography of the *Whole Earth* titles is also published as a Zotero group library: https://www.zotero.org/groups/6780946/ecomedia_whole_earth_bookshelf. The image explorer is maintained separately at https://prelia.fr/ecomedia/ (source code: https://gitlab.huma-num.fr/pictoria/pictoria/-/tree/main/explorateurs/ecomedia).
 

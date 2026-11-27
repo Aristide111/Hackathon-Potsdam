@@ -1,0 +1,19 @@
+name: pdf-illustrations
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - torchvision
+  - poppler            # nécessaire pour pdf2image
+  - opencv
+  - numpy
+  - pillow
+  - pip:
+    - pdf2image
+    - doclayout-yolo
+    - huggingface_hub
+    - easyocr          # OCR pour lire les légendes (optionnel mais recommandé)

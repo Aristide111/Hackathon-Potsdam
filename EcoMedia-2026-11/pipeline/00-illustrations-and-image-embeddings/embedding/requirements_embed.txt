@@ -1,0 +1,17 @@
+# Requirements for embed_local.py (MacBook Pro)
+# Install with: pip install -r requirements_embed.txt
+#
+# torch: install from https://pytorch.org — pick the right variant:
+#   Apple Silicon (MPS): pip install torch torchvision
+#   CUDA (Linux GPU):    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+torch>=2.1
+torchvision>=0.16
+transformers>=4.40
+Pillow>=10.0
+tqdm
+numpy>=1.24
+yake            # keyword extraction from Florence-2 captions
+einops          # required by Florence-2
+timm            # required by Florence-2
+accelerate      # optional but speeds up model loading
