@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<main class="home">
+  <div class="earth-box">
+    <img class="earth" src="{{ url_for('static', filename='img/earth.png') }}" alt="Terre">
+  </div>
+
+  <div class="center-layer">
+    <a class="btn btn--explore" href="{{ url_for('query') }}">Explore</a>
+    {% if sources %}
+    <ul class="sources" aria-label="Sources">
+      {% for name in sources %}<li>{{ name }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</main>
+{% endblock %}

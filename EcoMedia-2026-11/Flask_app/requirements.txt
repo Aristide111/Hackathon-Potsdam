@@ -1,0 +1,11 @@
+flask>=3.0
+python-dotenv>=1.0
+numpy>=1.26
+tqdm>=4.66
+pillow>=10.3
+torch>=2.2
+transformers>=4.49
+sentencepiece
+protobuf
+FlagEmbedding>=1.2
+weaviate-client>=4.9

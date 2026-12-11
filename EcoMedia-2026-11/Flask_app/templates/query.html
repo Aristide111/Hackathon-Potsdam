@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% block title %}Recherche – EcoMedia{% endblock %}
+{% block bottom %}{% endblock %}
+{% block body %}
+<main class="search-page">
+
+  <header class="page-head">
+    <a class="nav-back" href="{{ url_for('index') }}">← Accueil</a>
+    <h1>Recherche</h1>
+    <span class="small">Weaviate : <span class="key">{{ "connecté" if ready else "indisponible — merci de lancer l'instance Weaviate" }}</span></span>
+  </header>
+
+  <form class="search" id="search-form" method="post" enctype="multipart/form-data"
+        data-terms="{{ form_data.text }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+    <label>Collection
+      <select name="collection_name" id="coll">
+        {% for c in collections %}
+        <option value="{{ c }}" {{ "selected" if c == form_data.collection_name }}>{{ c }}</option>
+        {% endfor %}
+      </select>
+    </label>
+
+    <label class="grow">Texte
+      <input type="text" name="text" id="text" value="{{ form_data.text }}" maxlength="500"
+             placeholder="vide = premiers résultats" autofocus>
+    </label>
+
+    <label>Année de
+      <input type="number" name="year_min" class="year" value="{{ form_data.year_min }}"
+             {% if year_bounds[0] %}min="{{ year_bounds[0] }}" max="{{ year_bounds[1] }}" placeholder="{{ year_bounds[0] }}"{% endif %}>
+    </label>
+    <label>à
+      <input type="number" name="year_max" class="year" value="{{ form_data.year_max }}"
+             {% if year_bounds[0] %}min="{{ year_bounds[0] }}" max="{{ year_bounds[1] }}" placeholder="{{ year_bounds[1] }}"{% endif %}>
+    </label>
+
+    <label>Résultats
+      <input type="number" name="limit" class="year" min="1" max="500" value="{{ form_data.limit }}">
+    </label>
+
+    <label class="drop" id="drop" data-only="image" title="Recherche visuelle : choisissez ou déposez une image">
+      <input type="file" name="image_file" id="file" accept=".png,.jpg,.jpeg,.webp">
+      <img id="preview" alt="Aperçu" hidden>
+      <span id="drop-label">Image…</span>
+      <button type="button" id="file-clear" class="linkbtn" title="Retirer l'image" hidden>×</button>
+    </label>
+
+    <button type="submit" id="submit">Rechercher</button>
+
+    <p class="small hint" id="priority-hint" hidden>L'image est prioritaire : le texte sera ignoré.</p>
+    <p class="small hint" id="file-error" role="alert" hidden></p>
+  </form>
+
+  {% if error %}<div class="err" role="alert">{{ error }}</div>{% endif %}
+  {% if notice %}<div class="notice">{{ notice }}</div>{% endif %}
+
+  {% if results is not none %}
+    <p class="count"><strong>{{ results|length }}</strong> résultat{{ "s" if results|length > 1 }}
+      {% if uploaded_filename %}· image : {{ uploaded_filename }}{% endif %}</p>
+
+    {% if not results %}
+      <p class="empty">Aucun résultat. Essayez d'autres mots ou élargissez les années.</p>
+
+    {% elif form_data.collection_name == "Image" %}
+    <ul class="mosaic">
+      {% for r in results %}{% set p = r.properties %}
+      {% set urls = p._urls if p._urls is defined else {} %}
+      {% set img_url = p.thumbnail_url or urls.image_path_url or "" %}
+      {% set link = p.source_url or urls.image_path_url or img_url %}
+      {% if img_url %}
+      <li class="tile">
+        <a href="{{ link }}" target="_blank" rel="noopener noreferrer">
+          <img loading="lazy" src="{{ img_url }}" alt="{{ p.caption_text or p.ecomedia_id or 'Illustration' }}">
+          <span class="cap">
+            {% if p.caption_text %}<span class="cap-text">{{ p.caption_text }}</span>{% endif %}
+            <span class="cap-meta">{{ [p.periodical, p.year, ("p. " ~ p.page) if p.page else "", ("%.3f"|format(r.score)) if r.score is not none else ""]|select|join(" · ") }}</span>
+          </span>
+        </a>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+
+    {% else %}
+    <div class="text-results-list">
+      {% for r in results %}{% set p = r.properties %}
+      {% set urls = p._urls if p._urls is defined else {} %}
+      {% set main_text = p.text or p.title or p.question or p.caption_text or "" %}
+      {% set title_label = p.title or r.collection %}
+      <article class="result-split-row">
+        <div class="result-text-pane">
+          <div class="result-meta">
+            <strong>{{ title_label }}</strong>
+            <span class="small"> · {{ r.collection }}</span>
+            {% if r.score is not none %}<span class="score"> · score {{ "%.3f"|format(r.score) }}</span>{% endif %}
+          </div>
+          <div class="highlighted-content" data-text="{{ main_text }}">{{ main_text }}</div>
+          {% if urls.pdf_path_url %}
+          <a class="pdf-hint" href="{{ urls.pdf_path_url }}" target="_blank" rel="noopener noreferrer">Ouvrir le PDF ↗</a>
+          {% endif %}
+          <details class="result-props">
+            <summary>Détails</summary>
+            {% for k, v in p.items() %}
+              {% if v is not none and v != "" and k not in ["_urls", "_references", "text", "question"] %}
+              <div><strong>{{ k }}</strong> : {{ (v|string)[:250] }}</div>
+              {% endif %}
+            {% endfor %}
+          </details>
+        </div>
+
+        <aside class="result-page-pane" aria-label="Aperçu de la page">
+          {% if urls.image_path_url %}
+          <a class="page-preview-link" href="{{ urls.pdf_path_url or urls.image_path_url }}" target="_blank" rel="noopener noreferrer">
+            <img loading="lazy" src="{{ urls.image_path_url }}" alt="Aperçu page {{ p.page_number or '' }}">
+            <span class="small">{{ "Voir le PDF ↗" if urls.pdf_path_url else "Voir l'image ↗" }}</span>
+          </a>
+          {% else %}
+          <div class="page-fallback"><span>Aucun aperçu</span></div>
+          {% endif %}
+        </aside>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}
+  {% endif %}
+</main>
+<script src="{{ url_for('static', filename='js/query.js') }}" defer></script>
+{% endblock %}
