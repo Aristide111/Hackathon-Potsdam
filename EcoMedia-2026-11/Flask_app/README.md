@@ -12,8 +12,7 @@ It was developed on the occasion of the *EcoMedia Workshop on Historical Ecologi
 
 ## 1. Installation
 
-**Requirements:** Python 3.12, approximately 6 GB of disk space for the models and, ideally, a GPU (CPU execution is also supported, but will be slower).
-
+**Requirements:** Python 3.12, approximately 6 GB of disk space for the models.
 ```bash
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
@@ -101,7 +100,7 @@ Elle a été développée à l'occasion de l'atelier *EcoMedia Workshop on Histo
 
 ## 1. Installation
 
-**Prérequis :** Python 3.12, environ 6 Go d'espace disque pour les modèles et, idéalement, un GPU (l'exécution sur CPU reste possible, mais sera plus lente).
+**Prérequis :** Python 3.12, environ 6 Go d'espace disque pour les modèles.
 
 ```bash
 python -m venv .venv
@@ -189,7 +188,7 @@ Sie wurde im Rahmen des Workshops *EcoMedia Workshop on Historical Ecological Pe
 
 ## 1. Installation
 
-**Voraussetzungen:** Python 3.12, etwa 6 GB freier Festplattenspeicher für die Modelle und idealerweise eine GPU (die Ausführung auf der CPU ist ebenfalls möglich, jedoch langsamer).
+**Voraussetzungen:** Python 3.12, etwa 6 GB freier Festplattenspeicher für die Modelle.
 
 ```bash
 python -m venv .venv
